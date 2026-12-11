@@ -45,7 +45,7 @@ img { max-width: 100%; display: block; }
 .hero-intro { padding-left: 4.2vw; z-index: 1; }
 .eyebrow { font-size: 10px; letter-spacing: .16em; line-height: 1.6; font-weight: 500; text-transform: uppercase; }
 .hero-eyebrow { color: var(--muted); margin-bottom: 33px; }
-h1 { font-size: clamp(76px, 8.8vw, 142px); line-height: .92; }
+h1 { font-size: clamp(56px, 6.5vw, 106px); line-height: .96; }
 .hero-description { max-width: 500px; margin-top: 30px; font-size: 18px; line-height: 1.8; }
 .hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 17px; margin-top: 30px; }
 .button { min-height: 52px; padding: 13px 22px; display: inline-flex; align-items: center; justify-content: space-between; gap: 30px; border: 1px solid transparent; border-radius: 0; font-size: 12px; font-weight: 500; line-height: 1.8; }
@@ -166,7 +166,7 @@ html[lang='ja'] .eyebrow { letter-spacing: .1em; }
   .language-link { margin-left: auto; position: absolute; right: 6vw; top: 27px; }
   .hero { padding: 152px 6vw 0; display: block; }
   .hero-eyebrow { font-size: 8px; margin-bottom: 30px; }
-  h1 { font-size: clamp(73px, 14.7vw, 108px); }
+  h1 { font-size: clamp(44px, 13.4vw, 96px); }
   .hero-description { max-width: 470px; font-size: 16px; margin-top: 26px; }
   .hero-actions { gap: 16px; margin-top: 25px; }
   .button { min-height: 51px; }
