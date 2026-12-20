@@ -178,33 +178,43 @@
     <aside class="section-marker" aria-hidden="true"><span>01</span><span lang="ja">実績</span></aside>
     <div class="section-content">
       <div class="section-heading"><h2 id="problems-title">実施したプロジェクト。</h2><p>実際に担当した5つのプロジェクトと、それぞれで行ったことです。企業名は伏せています。</p></div>
-      <ul class="project-grid">
-        <li class="project" id="work-robotics">
-          <h3><span>フィジカルAI</span> ビンピッキング</h3>
-          <ul><li>密集した薄い透明袋の点群セグメンテーション</li><li>6D姿勢推定と把持計画</li><li>認識からロボット制御までを一つのパイプラインに接続</li><li>人が介入しない、実機での自律ピッキング</li></ul>
-          <a class="case-contact" href="#contact" data-topic="robotics">似た課題を相談する <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-documents">
-          <h3><span>文書AI</span> 技術報告書の検索</h3>
-          <ul><li>スキャン、図、手書きの注記からのOCR・視覚言語モデルによる抽出</li><li>キーワード、意味的類似性、メタデータ、情報間の関係を組み合わせた検索</li><li>日本語の技術報告書の出典にリンクした回答</li><li>抽出、検索、回答の根拠付けを段階ごとに評価</li></ul>
-          <a class="case-contact" href="#contact" data-topic="documents">似た課題を相談する <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-geospatial">
-          <h3><span>地理空間AI</span> 屋根の3D再構成</h3>
-          <ul><li>衛星画像、LiDAR、メッシュ、点群からの屋根3Dモデル</li><li>傾斜、向き、影、反射率を使った太陽光ポテンシャル解析</li><li>タイル分割、ノイズ除去、マスク生成、座標合わせの自動化</li><li>建物ごとの投資収益性評価と、解析コストの削減</li></ul>
-          <a class="case-contact" href="#contact" data-topic="geospatial">似た課題を相談する <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-medical">
-          <h3><span>医用画像AI</span> 膝の画像解析</h3>
-          <ul><li>骨・軟骨・骨棘を解析する機械学習コンポーネント</li><li>膝手術計画ソフトウェアの一部として開発</li><li>小さな対象クラス、クラス不均衡、曖昧な境界への対応</li><li>研究とソフトウェア開発の範囲。臨床性能を示すものではありません</li></ul>
-          <a class="case-contact" href="#contact" data-topic="medical">似た課題を相談する <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-simulation">
-          <h3><span>科学技術計算</span> 分子シミュレーション</h3>
-          <ul><li>量子化学計算による分子間相互作用の解析</li><li>その結果を取り入れた古典分子動力学の力場</li><li>極性液晶の配向、分極、3次元欠陥構造のシミュレーション</li><li>相転移とドメイン形成の機構を明らかにし、査読付き研究成果に貢献</li></ul>
-          <a class="case-contact" href="#contact" data-topic="simulation">似た課題を相談する <span aria-hidden="true">↗</span></a>
-        </li>
-      </ul>
+      <div class="project-list">
+        <details class="project" id="work-robotics" name="projects" open>
+          <summary><span class="project-field">フィジカルAI</span><h3>ビンピッキング</h3><span class="project-result">人が介入しない、実機での自律ピッキング。</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>セグメンテーション</strong><span>密集した薄い透明袋を、点群から一つずつ分離。</span></li><li><strong>姿勢推定・把持計画</strong><span>袋ごとの6D姿勢推定と把持計画。</span></li><li><strong>制御</strong><span>認識からロボット制御までを一つのパイプラインに接続。</span></li></ol>
+            <div class="project-outcome"><strong>結果</strong><p>人が介入しない、実機での自律ピッキング。</p><a href="#contact" data-topic="robotics">似た課題を相談する <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-documents" name="projects">
+          <summary><span class="project-field">文書AI</span><h3>技術報告書の検索</h3><span class="project-result">日本語の技術報告書の出典にリンクした回答。</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>抽出</strong><span>スキャン、図、手書きの注記からのOCR・視覚言語モデルによる抽出。</span></li><li><strong>検索</strong><span>キーワード、意味的類似性、メタデータ、情報間の関係を組み合わせた検索。</span></li><li><strong>評価</strong><span>抽出、検索、回答の根拠付けを段階ごとに評価。</span></li></ol>
+            <div class="project-outcome"><strong>結果</strong><p>日本語の技術報告書の出典にリンクした回答。</p><a href="#contact" data-topic="documents">似た課題を相談する <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-geospatial" name="projects">
+          <summary><span class="project-field">地理空間AI</span><h3>屋根の3D再構成</h3><span class="project-result">建物ごとの投資収益性評価と、解析コストの削減。</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>3D再構成</strong><span>衛星画像、LiDAR、メッシュ、点群からの屋根3Dモデル。</span></li><li><strong>解析</strong><span>傾斜、向き、影、反射率を使った太陽光ポテンシャル解析。</span></li><li><strong>自動化</strong><span>タイル分割、ノイズ除去、マスク生成、座標合わせを自動化。</span></li></ol>
+            <div class="project-outcome"><strong>結果</strong><p>建物ごとの投資収益性評価と、解析コストの削減。</p><a href="#contact" data-topic="geospatial">似た課題を相談する <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-medical" name="projects">
+          <summary><span class="project-field">医用画像AI</span><h3>膝の画像解析</h3><span class="project-result">研究とソフトウェア開発の範囲。臨床性能を示すものではありません。</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>モデル開発</strong><span>骨・軟骨・骨棘を解析する機械学習コンポーネント。</span></li><li><strong>難所への対応</strong><span>小さな対象クラス、クラス不均衡、曖昧な境界への対応。</span></li><li><strong>組み込み</strong><span>膝手術計画ソフトウェアの一部として開発。</span></li></ol>
+            <div class="project-outcome"><strong>範囲</strong><p>研究とソフトウェア開発の範囲。臨床性能を示すものではありません。</p><a href="#contact" data-topic="medical">似た課題を相談する <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-simulation" name="projects">
+          <summary><span class="project-field">科学技術計算</span><h3>分子シミュレーション</h3><span class="project-result">相転移とドメイン形成の機構を明らかにし、査読付き研究成果に貢献。</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>量子化学計算</strong><span>量子化学計算による分子間相互作用の解析。</span></li><li><strong>力場の構築</strong><span>その結果を取り入れた古典分子動力学の力場。</span></li><li><strong>シミュレーション</strong><span>極性液晶の配向、分極、3次元欠陥構造のシミュレーション。</span></li></ol>
+            <div class="project-outcome"><strong>結果</strong><p>相転移とドメイン形成の機構を明らかにし、査読付き研究成果に貢献。</p><a href="#contact" data-topic="simulation">似た課題を相談する <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+      </div>
       <a class="other-problem" href="#contact" data-topic="other"><span><strong>ここにない課題も。</strong> データと難しい問いがあれば、ぜひ聞かせてください。</span><span aria-hidden="true">↗</span></a>
     </div>
   </section>

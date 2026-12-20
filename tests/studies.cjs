@@ -14,24 +14,28 @@ const { createServer } = require('./serve.cjs');
       const page = await context.newPage();
       try {
         await page.goto(base + lang);
-        const projects = page.locator('.project-grid > .project');
-        assert.equal(await projects.count(), 5, 'all five projects need a column');
+        const projects = page.locator('.project-list > details.project');
+        assert.equal(await projects.count(), 5, 'all five projects need a row');
         assert.equal(await page.locator('#problems svg').count(), 0, 'projects are text only');
+        const open = () => projects.evaluateAll(rows => rows.filter(row => row.open).map(row => row.id));
+        assert.deepEqual(await open(), ['work-robotics'], 'the first project starts open');
         for (const project of await projects.all()) {
-          assert.equal(await project.locator('h3 span').count(), 1, 'each title names its field first');
-          assert.ok((await project.locator('h3').innerText()).trim().length > 8);
-          assert.ok(await project.locator('ul > li').count() >= 3, 'each project lists what was done');
+          assert.equal(await project.locator('summary .project-field').count(), 1, 'each row names its field');
+          assert.ok((await project.locator('summary h3').innerText()).trim().length > 3);
+          // Keyboard, without JavaScript: Enter on the row opens it and closes the others.
+          await project.locator('summary').focus();
+          if (!await project.evaluate(row => row.open)) await page.keyboard.press('Enter');
+          assert.deepEqual(await open(), [await project.getAttribute('id')], 'one project open at a time');
+          assert.equal(await project.locator('.project-steps > li').count(), 3, 'three steps per project');
+          assert.equal(await project.locator('.project-outcome p').isVisible(), true, 'the result shows when open');
           assert.equal(await project.locator('a[data-topic]').count(), 1, 'each project links to the contact form');
         }
-        // Columns per row at each width: five across on a desktop, one on a phone.
-        for (const [width, columns] of [[1440, 5], [1100, 3], [800, 2], [390, 1], [320, 1]]) {
+        for (const width of [1440, 1100, 800, 390, 320]) {
           await page.setViewportSize({ width, height: 900 });
-          const tops = await projects.evaluateAll(nodes => nodes.map(n => Math.round(n.getBoundingClientRect().top)));
-          assert.equal(tops.filter(top => top === tops[0]).length, columns, `${columns} columns at ${width}`);
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `no sideways scroll at ${width}`);
           assert.ok(await projects.evaluateAll(nodes => nodes.every(n => n.scrollWidth <= n.clientWidth + 1)), `no clipped text at ${width}`);
         }
-        console.log(`PASS ${lang || 'en/'} five text-only project columns at every width, without JavaScript`);
+        console.log(`PASS ${lang || 'en/'} five project rows open one at a time by keyboard, without JavaScript`);
       } catch (e) { failed = true; console.error('FAIL', lang || 'en/', e.message); }
       finally { await context.close(); }
     }

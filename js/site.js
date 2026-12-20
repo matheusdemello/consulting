@@ -7,6 +7,14 @@
     new IntersectionObserver(([entry]) => header.classList.toggle('scrolled', !entry.isIntersecting), { rootMargin: '-80px 0px 0px' }).observe(hero);
   } else header.classList.add('scrolled');
 
+  // A link to one project (#work-<name>) opens its row before scrolling to it.
+  const openLinked = () => {
+    const row = location.hash.startsWith('#work-') && document.getElementById(location.hash.slice(1));
+    if (row && row.matches('details.project')) { row.open = true; row.scrollIntoView(); }
+  };
+  addEventListener('hashchange', openLinked);
+  openLinked();
+
   const form = document.querySelector('#contact-form');
   const topic = document.querySelector('#topic');
   document.querySelectorAll('[data-topic]').forEach(link => link.addEventListener('click', () => {

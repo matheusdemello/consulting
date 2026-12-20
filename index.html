@@ -177,33 +177,43 @@
     <aside class="section-marker" aria-hidden="true"><span>01</span><span lang="ja">実績</span></aside>
     <div class="section-content">
       <div class="section-heading"><h2 id="problems-title">Projects delivered.</h2><p>Five projects I worked on, with what was done in each. Company names are left out.</p></div>
-      <ul class="project-grid">
-        <li class="project" id="work-robotics">
-          <h3><span>Physical AI</span> Bin picking</h3>
-          <ul><li>Point-cloud segmentation of thin, transparent bags packed tightly together</li><li>6D pose estimation and grasp planning</li><li>Perception connected to robot control in one pipeline</li><li>Autonomous picks on a real robot, with no human intervention</li></ul>
-          <a class="case-contact" href="#contact" data-topic="robotics">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-documents">
-          <h3><span>Document AI</span> Technical report search</h3>
-          <ul><li>OCR and vision-language extraction from scans, diagrams, and handwritten notes</li><li>Retrieval combining keywords, semantic similarity, metadata, and links between records</li><li>Answers linked back to their source in Japanese technical reports</li><li>Extraction, retrieval, and answer grounding each evaluated separately</li></ul>
-          <a class="case-contact" href="#contact" data-topic="documents">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-geospatial">
-          <h3><span>Geospatial AI</span> 3D roof reconstruction</h3>
-          <ul><li>3D roof models from satellite imagery, LiDAR, meshes, and point clouds</li><li>Solar-potential analysis using slope, orientation, shadow, and reflectance</li><li>Automated tiling, denoising, mask generation, and coordinate alignment</li><li>Investment-return assessment per building, at lower analysis cost</li></ul>
-          <a class="case-contact" href="#contact" data-topic="geospatial">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-medical">
-          <h3><span>Medical imaging AI</span> Knee image analysis</h3>
-          <ul><li>Machine-learning components for bone, cartilage, and osteophyte analysis</li><li>Built as part of knee-planning software</li><li>Small target classes, class imbalance, and ambiguous boundaries</li><li>Research and software development; no claim of clinical performance</li></ul>
-          <a class="case-contact" href="#contact" data-topic="medical">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </li>
-        <li class="project" id="work-simulation">
-          <h3><span>Scientific computing</span> Molecular simulation</h3>
-          <ul><li>Quantum-chemical calculations of molecular interactions</li><li>Classical molecular-dynamics force fields built from those results</li><li>Alignment, polarization, and 3D defect structures in polar liquid crystals</li><li>Mechanisms of phase transitions and domain formation, contributing to peer-reviewed research</li></ul>
-          <a class="case-contact" href="#contact" data-topic="simulation">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </li>
-      </ul>
+      <div class="project-list">
+        <details class="project" id="work-robotics" name="projects" open>
+          <summary><span class="project-field">Physical AI</span><h3>Bin picking</h3><span class="project-result">Autonomous picks on a real robot, with no human intervention.</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>Segment</strong><span>Point-cloud segmentation separates thin, transparent bags packed tightly together.</span></li><li><strong>Estimate</strong><span>6D pose estimation and grasp planning for each bag.</span></li><li><strong>Control</strong><span>Perception connected to robot control in one pipeline.</span></li></ol>
+            <div class="project-outcome"><strong>Result</strong><p>Autonomous picks on a real robot, with no human intervention.</p><a href="#contact" data-topic="robotics">Discuss a similar project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-documents" name="projects">
+          <summary><span class="project-field">Document AI</span><h3>Technical report search</h3><span class="project-result">Answers linked back to their source in Japanese technical reports.</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>Extract</strong><span>OCR and vision-language extraction from scans, diagrams, and handwritten notes.</span></li><li><strong>Retrieve</strong><span>Retrieval combining keywords, semantic similarity, metadata, and links between records.</span></li><li><strong>Evaluate</strong><span>Extraction, retrieval, and answer grounding each evaluated separately.</span></li></ol>
+            <div class="project-outcome"><strong>Result</strong><p>Answers linked back to their source in Japanese technical reports.</p><a href="#contact" data-topic="documents">Discuss a similar project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-geospatial" name="projects">
+          <summary><span class="project-field">Geospatial AI</span><h3>3D roof reconstruction</h3><span class="project-result">Investment-return assessment per building, at lower analysis cost.</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>Reconstruct</strong><span>3D roof models from satellite imagery, LiDAR, meshes, and point clouds.</span></li><li><strong>Analyze</strong><span>Solar potential from slope, orientation, shadow, and reflectance.</span></li><li><strong>Automate</strong><span>Tiling, denoising, mask generation, and coordinate alignment run without manual steps.</span></li></ol>
+            <div class="project-outcome"><strong>Result</strong><p>Investment-return assessment per building, at lower analysis cost.</p><a href="#contact" data-topic="geospatial">Discuss a similar project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-medical" name="projects">
+          <summary><span class="project-field">Medical imaging AI</span><h3>Knee image analysis</h3><span class="project-result">Research and software development; no claim of clinical performance.</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>Model</strong><span>Machine-learning components for bone, cartilage, and osteophyte analysis.</span></li><li><strong>Handle</strong><span>Small target classes, class imbalance, and ambiguous boundaries.</span></li><li><strong>Integrate</strong><span>Built as part of knee-planning software.</span></li></ol>
+            <div class="project-outcome"><strong>Scope</strong><p>Research and software development; no claim of clinical performance.</p><a href="#contact" data-topic="medical">Discuss a similar project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+        <details class="project" id="work-simulation" name="projects">
+          <summary><span class="project-field">Scientific computing</span><h3>Molecular simulation</h3><span class="project-result">Mechanisms of phase transitions and domain formation, contributing to peer-reviewed research.</span><span class="project-toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <ol class="project-steps"><li><strong>Calculate</strong><span>Quantum-chemical calculations of molecular interactions.</span></li><li><strong>Parameterize</strong><span>Classical molecular-dynamics force fields built from those results.</span></li><li><strong>Simulate</strong><span>Alignment, polarization, and 3D defect structures in polar liquid crystals.</span></li></ol>
+            <div class="project-outcome"><strong>Result</strong><p>Mechanisms of phase transitions and domain formation, contributing to peer-reviewed research.</p><a href="#contact" data-topic="simulation">Discuss a similar project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </details>
+      </div>
       <a class="other-problem" href="#contact" data-topic="other"><span><strong>Something else?</strong> If there’s data and a hard question, describe it.</span><span aria-hidden="true">↗</span></a>
     </div>
   </section>

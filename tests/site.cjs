@@ -95,6 +95,8 @@ const { createServer } = require('./serve.cjs');
       await page.goto(base + '#work-medical');
       await page.waitForTimeout(400);
       const project = page.locator('#work-medical');
+      assert.equal(await project.evaluate(row => row.open), true, 'the linked project opens');
+      assert.equal(await page.locator('#work-robotics').evaluate(row => row.open), false);
       const header = await page.locator('.site-header').evaluate(el => el.getBoundingClientRect().height);
       const top = await project.evaluate(el => el.getBoundingClientRect().top);
       assert.ok(top >= header - 1 && top < 400, `project landed at ${top} behind a ${header} header`);
